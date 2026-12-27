@@ -1,11 +1,14 @@
 Package: moalstringdbxt
 Title: moalstringdbxt
-Version: 1.0.0
+Version: 1.0.1
 Authors@R: 
     person("Florent", "Dumont", , "florent.dumont@universite-paris-saclay.fr", role = c("aut", "cre"))
 Description: MOAL annotations.
 License: GPL-3
-Depends: 
-    R (>= 4.3)
+Depends: R (>= 4.6)
 Encoding: UTF-8
-LazyData: FALSE
+NeedsCompilation: no
+Packaged: 2026-12-27 15:30:31 UTC; fdumont
+Author: Florent Dumont [aut, cre]
+Maintainer: Florent Dumont <florent.dumont@universite-paris-saclay.fr>
+Config/roxygen2/version: 8.1.2
