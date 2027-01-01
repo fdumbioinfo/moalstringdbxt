@@ -2,13 +2,16 @@ Package: moalstringdbxt
 Title: moalstringdbxt
 Version: 1.0.1
 Authors@R: 
-    person("Florent", "Dumont", , "florent.dumont@universite-paris-saclay.fr", role = c("aut", "cre"))
-Description: MOAL annotations.
+    person("Florent", "Dumont", , "florent.dumont@universite-paris-saclay.fr", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-4439-5070"))
+Description: MOAL StringDB interaction annotation package.
 License: GPL-3
+URL: https://fdumbioinfo.r-universe.dev/moal
 Depends: R (>= 4.5)
 Encoding: UTF-8
 Config/roxygen2/version: 8.1.2
 NeedsCompilation: no
-Packaged: 2026-12-30 19:29:53 UTC; fdumont
-Author: Florent Dumont [aut, cre]
+Packaged: 2027-01-01 20:12:50 UTC; fdumont
+Author: Florent Dumont [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-4439-5070>)
 Maintainer: Florent Dumont <florent.dumont@universite-paris-saclay.fr>
